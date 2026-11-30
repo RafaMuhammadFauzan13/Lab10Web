@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+    margin: 0;
+}
+header, .layout, footer {
+    width: 1000px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+header h1 {
+    margin: 0;
+    padding: 20px 0 12px;
+    border-bottom: 2px solid #2b5fd9;
+}
+.layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+nav {
+    width: 170px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+nav a {
+    display: block;
+    padding: 8px 10px;
+    border-radius: 4px;
+    color: #2b5fd9;
+    text-decoration: none;
+}
+nav a:hover {
+    background: #e8efff;
+}
+main {
+    flex: 1;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 4px 20px 20px;
+    min-width: 0;
+}
+main h2 {
+    margin: 16px 0;
+}
+main > p > a, main > a {
+    display: inline-block;
+    background: #2b5fd9;
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 14px;
+    border-radius: 4px;
+}
+footer {
+    border-top: 1px solid #ddd;
+    text-align: center;
+    color: #666;
+    padding: 10px 0 20px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: middle;
+}
+th {
+    background: #eef1f6;
+    text-align: center;
+}
+table.barang td:nth-child(4), table.barang td:nth-child(5), table.barang td:nth-child(6) {
+    text-align: right;
+}
+table.barang td:first-child {
+    text-align: center;
+}
+td:last-child a {
+    margin-right: 8px;
+}
+img {
+    width: 60px;
+    height: 80px;
+    object-fit: contain;
+}
+form td:first-child {
+    width: 130px;
+    text-align: left;
+    border: none;
+}
+form td {
+    border: none;
+}
+form input[type="text"], form select, form textarea {
+    padding: 6px;
+    width: 240px;
+}
+form textarea {
+    width: 320px;
+}
+form button {
+    background: #2b5fd9;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.error {
+    color: #b00020;
+}
+td form {
+    display: inline;
+    margin: 0;
+}
+td form button {
+    background: #c62828;
+    padding: 3px 10px;
+    font-size: 13px;
+}
